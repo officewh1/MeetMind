@@ -1,0 +1,27 @@
+# API 密钥
+.env
+
+# 本地模型（体积过大）
+models/
+
+# 运行时生成的面试记录和报告（保留 docs 截图文件夹）
+meetings/*
+!meetings/docs/
+
+# IDE 配置
+.idea/
+
+# 测试用简历（含个人信息）
+test_resume.pdf
+
+# 候选人个人信息
+knowledge_base/candidates.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.log
